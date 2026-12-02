@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/mrpatg/godbeydev#readme",
   "dependencies": {
-    "html-minifier": "^3.5.21"
+    "html-minifier": "^5.0.1"
   }
 }
